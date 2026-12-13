@@ -1,4 +1,4 @@
-import type { Game } from "../entities/Game";
+import type { Game } from "@snapbets/shared-types/Game.ts";
 import { GameCard } from "./gameDayCard";
 
 type Props = {
